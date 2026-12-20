@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard de cursos</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#">
+      <img src="img/logo.svg" alt="" width="32" height="32">
+      LeonidasEsteban.com
+    </a>
+    <nav aria-label="Principal">
+      <ul class="nav">
+        <li><a href="#" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM8 20h8M12 16v4"/></svg>Cursos</a></li>
+        <li><a href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM9 8h6M9 12h6"/></svg>Clases</a></li>
+        <li><a href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>Módulos</a></li>
+        <li><a href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Estadísticas</a></li>
+        <li><a href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v12H8l-4 3z"/></svg>Mensajes</a></li>
+        <li><a href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M9 3v4M15 3v4"/></svg>Calendario</a></li>
+        <li><a href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg>Ajustes</a></li>
+        <li><a href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 17v.5M10 10a2 2 0 1 1 3 1.7c-.7.4-1 1-1 1.8"/></svg>Ayuda</a></li>
+      </ul>
+    </nav>
+    <div class="user">
+      <img src="img/ada.webp" alt="">
+      <span>Ada Lovelace</span>
+      <button type="button" aria-label="Cerrar sesión"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H5v14h5M14 8l4 4-4 4M8 12h10"/></svg></button>
+    </div>
+  </aside>
+
+  <main>
+    <form class="search" role="search">
+      <label for="buscar">Buscar</label>
+      <input id="buscar" type="search" placeholder="Buscar curso...">
+      <button type="submit">Buscar</button>
+    </form>
+
+    <section class="stats" aria-label="Resumen">
+      <div class="stat">
+        <p>Estudiantes activos:</p>
+        <p>22771</p>
+      </div>
+      <div class="stat">
+        <p>Ingresos del mes:</p>
+        <p>48320 USD</p>
+        <p class="trend">+12%</p>
+      </div>
+      <div class="stat">
+        <p>Cursos publicados:</p>
+        <p>3</p>
+      </div>
+    </section>
+
+    <section class="featured" aria-labelledby="destacado">
+      <img src="img/curso-destacado.webp" alt="">
+      <div>
+        <p>Curso destacado</p>
+        <h2 id="destacado">Curso esencial de JavaScript y el DOM</h2>
+        <p>Aprende a darle vida a tus páginas: eventos, el DOM y módulos, con un proyecto real en cada capítulo.</p>
+      </div>
+    </section>
+
+    <section class="courses" aria-labelledby="todos">
+      <div class="courses-header">
+        <h1 id="todos">Todos los cursos (5)</h1>
+        <button type="button" class="danger">Eliminar</button>
+        <button type="button">Exportar</button>
+        <button type="button">Agregar curso</button>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th><input type="checkbox" aria-label="Seleccionar todos"></th>
+            <th></th>
+            <th>Nombre del curso</th>
+            <th>Slug</th>
+            <th>Estatus</th>
+            <th>Precio</th>
+            <th>Duración</th>
+            <th><span class="visually-hidden">Acciones</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><input type="checkbox" aria-label="Seleccionar Curso de introducción al desarrollo web"></td>
+            <td><img src="img/desarrollo-web.png" alt=""></td>
+            <td><a href="#">Curso de introducción al desarrollo web</a></td>
+            <td>desarrollo-web</td>
+            <td><span class="status published">Published</span></td>
+            <td><span class="price">Precio: 0 USD</span></td>
+            <td>Duración: 2 hr</td>
+            <td><details class="menu"><summary aria-label="Acciones">⋯</summary><ul><li><a href="#">Editar</a></li><li><a href="#">Duplicar</a></li><li><a href="#">Eliminar</a></li></ul></details></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" aria-label="Seleccionar Curso esencial de HTML y CSS"></td>
+            <td><img src="img/html-css.png" alt=""></td>
+            <td><a href="#">Curso esencial de HTML y CSS</a></td>
+            <td>html-css-fundamentos</td>
+            <td><span class="status published">Published</span></td>
+            <td><span class="price">Precio: 50 USD</span></td>
+            <td>Duración: 10 hr</td>
+            <td><details class="menu"><summary aria-label="Acciones">⋯</summary><ul><li><a href="#">Editar</a></li><li><a href="#">Duplicar</a></li><li><a href="#">Eliminar</a></li></ul></details></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" aria-label="Seleccionar Curso de CSS Grid Layout e Interfaces"></td>
+            <td><img src="img/css-grid.png" alt=""></td>
+            <td><a href="#">Curso de CSS Grid Layout e Interfaces</a></td>
+            <td>css-grid-layout-interfaces</td>
+            <td><span class="status published">Published</span></td>
+            <td><span class="price">Precio: 50 USD</span></td>
+            <td>Duración: 10 hr</td>
+            <td><details class="menu"><summary aria-label="Acciones">⋯</summary><ul><li><a href="#">Editar</a></li><li><a href="#">Duplicar</a></li><li><a href="#">Eliminar</a></li></ul></details></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" aria-label="Seleccionar Curso esencial de JavaScript y el DOM"></td>
+            <td><img src="img/javascript-dom.png" alt=""></td>
+            <td><a href="#">Curso esencial de JavaScript y el DOM</a></td>
+            <td>javascript</td>
+            <td><span class="status draft">Draft</span></td>
+            <td><span class="price">Precio: 120 USD</span></td>
+            <td>Duración: 10 hr</td>
+            <td><details class="menu"><summary aria-label="Acciones">⋯</summary><ul><li><a href="#">Editar</a></li><li><a href="#">Duplicar</a></li><li><a href="#">Eliminar</a></li></ul></details></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" aria-label="Seleccionar Curso de JavaScript Avanzado"></td>
+            <td><img src="img/javascript-avanzado.png" alt=""></td>
+            <td><a href="#">Curso de JavaScript Avanzado</a></td>
+            <td>javascript-avanzado</td>
+            <td><span class="status draft">Draft</span></td>
+            <td><span class="price">Precio: 50 USD</span></td>
+            <td>Duración: 8 hr</td>
+            <td><details class="menu"><summary aria-label="Acciones">⋯</summary><ul><li><a href="#">Editar</a></li><li><a href="#">Duplicar</a></li><li><a href="#">Eliminar</a></li></ul></details></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="review" aria-labelledby="revision">
+      <h2 id="revision">Clases en revisión</h2>
+      <div class="empty">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 9h8M8 13h5"/></svg>
+        <p>No hay datos</p>
+      </div>
+    </section>
+  </main>
+
+  <aside class="new-course" aria-labelledby="nuevo">
+    <h2 id="nuevo">Nuevo curso</h2>
+    <form>
+      <label for="nombre">Nombre</label>
+      <input id="nombre" type="text" value="Curso de diseño de interfaces">
+      <label for="descripcion">Descripción</label>
+      <textarea id="descripcion" rows="4">Aprende a diseñar interfaces que se ven profesionales sin ser diseñador.</textarea>
+      <p class="help">La descripción se muestra en la página del curso, en los buscadores y cuando alguien comparte el enlace en redes sociales, así que escribe en una o dos frases qué va a aprender el estudiante y para quién es el curso.</p>
+      <fieldset>
+        <legend>Nivel</legend>
+        <label><input type="radio" name="nivel" value="basico" checked> Básico</label>
+        <label><input type="radio" name="nivel" value="intermedio"> Intermedio</label>
+        <label><input type="radio" name="nivel" value="avanzado"> Avanzado</label>
+      </fieldset>
+      <label for="precio">Precio en USD</label>
+      <input id="precio" type="number" value="50">
+      <button type="submit">Guardar</button>
+    </form>
+  </aside>
+</body>
+</html>

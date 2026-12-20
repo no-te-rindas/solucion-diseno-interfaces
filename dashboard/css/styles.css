@@ -1,0 +1,385 @@
+:root {
+  --space-1: 3px;
+  --space-2: 6px;
+  --space-3: 9px;
+  --space-4: 12px;
+  --space-5: 15px;
+  --space-6: 18px;
+  --space-7: 21px;
+  --space-8: 24px;
+
+  --text-xs: 13px;
+  --text-sm: 14px;
+  --text-base: 15px;
+  --text-lg: 17px;
+  --text-xl: 22px;
+  --text-2xl: 26px;
+
+  --grey-50: hsl(0 0% 97%);
+  --grey-100: hsl(0 0% 93%);
+  --grey-200: hsl(0 0% 85%);
+  --grey-300: hsl(0 0% 72%);
+  --grey-500: hsl(0 0% 46%);
+  --grey-700: hsl(0 0% 28%);
+  --grey-800: hsl(0 0% 18%);
+  --grey-900: hsl(0 0% 11%);
+
+  --primary-50: hsl(330 40% 96%);
+  --primary-100: hsl(330 40% 90%);
+  --primary-500: hsl(329 45% 45%);
+  --primary-700: hsl(322 40% 32%);
+
+  --green-100: hsl(158 25% 90%);
+  --green-700: hsl(163 35% 24%);
+  --purple-100: hsl(268 30% 94%);
+  --purple-700: hsl(274 30% 35%);
+  --red-700: hsl(354 35% 38%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  display: grid;
+  grid-template-columns: 20% 1fr 30%;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  font-size: var(--text-base);
+  color: var(--grey-800);
+  background: #fff;
+}
+
+svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+img {
+  max-width: 100%;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-5) var(--space-3);
+  border-right: 1px solid var(--grey-200);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-base);
+  color: var(--grey-800);
+  text-decoration: none;
+}
+
+.nav {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav a {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2);
+  font-size: var(--text-base);
+  color: var(--grey-800);
+  text-decoration: none;
+  border-bottom: 1px solid var(--grey-200);
+}
+
+.nav svg {
+  width: 30px;
+  height: 30px;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: auto;
+}
+
+.user img {
+  width: 40px;
+  border-radius: 50%;
+}
+
+.user button {
+  margin-left: auto;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--grey-800);
+}
+
+main {
+  padding: var(--space-5) var(--space-6);
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.search input {
+  width: 100%;
+  padding: var(--space-2);
+  border: 1px solid var(--grey-200);
+  border-radius: 3px;
+  font-size: var(--text-base);
+}
+
+.search button {
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--grey-500);
+  border-radius: 12px;
+  background: var(--grey-100);
+  font-size: var(--text-base);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3);
+  margin-top: var(--space-5);
+}
+
+.stat {
+  padding: var(--space-3);
+  border: 1px solid var(--grey-200);
+  border-radius: 7px;
+}
+
+.stat p {
+  margin: 0;
+  font-size: var(--text-base);
+}
+
+.stat .trend {
+  color: var(--green-700);
+}
+
+.featured {
+  display: grid;
+  margin-top: var(--space-5);
+}
+
+.featured > * {
+  grid-area: 1 / 1;
+}
+
+.featured > img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 7px;
+}
+
+.featured div {
+  align-self: end;
+  padding: var(--space-5);
+  color: #fff;
+}
+
+.featured h2 {
+  margin: 0;
+  font-size: var(--text-2xl);
+}
+
+.featured p {
+  margin: var(--space-2) 0;
+}
+
+.courses {
+  margin-top: var(--space-5);
+}
+
+.courses-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.courses-header h1 {
+  margin: 0 auto 0 0;
+  font-size: var(--text-2xl);
+}
+
+.courses-header button {
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--grey-500);
+  border-radius: 12px;
+  background: var(--grey-100);
+  font-size: var(--text-base);
+}
+
+.courses-header .danger {
+  border-color: #d62828;
+  background: #d62828;
+  color: #fff;
+}
+
+table {
+  width: 100%;
+  margin-top: var(--space-3);
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: var(--space-3) var(--space-2);
+  border: 1px solid var(--grey-200);
+  text-align: center;
+  font-size: var(--text-base);
+}
+
+td img {
+  width: 30px;
+}
+
+td a {
+  color: #0645ad;
+}
+
+.status {
+  display: inline-block;
+  padding: var(--space-1) var(--space-3);
+  border-radius: 20px;
+  color: #ddd;
+}
+
+.published {
+  background: #2a9d8f;
+}
+
+.draft {
+  background: #8d8d99;
+}
+
+.price {
+  display: inline-block;
+  padding: var(--space-1) var(--space-3);
+  border-radius: 20px;
+  background: #7b2cbf;
+  color: #bbb;
+}
+
+.menu {
+  position: relative;
+}
+
+.menu summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+.menu ul {
+  position: absolute;
+  right: 0;
+  z-index: 1;
+  margin: 0;
+  padding: var(--space-2);
+  list-style: none;
+  background: #fff;
+  border: 1px solid var(--grey-200);
+}
+
+.menu a {
+  display: block;
+  padding: var(--space-1) var(--space-2);
+  color: var(--grey-800);
+}
+
+.review {
+  margin-top: var(--space-5);
+}
+
+.review h2 {
+  font-size: var(--text-xl);
+}
+
+.empty {
+  padding: var(--space-5);
+  border: 1px dashed var(--grey-200);
+  text-align: center;
+  color: var(--grey-500);
+}
+
+.empty svg {
+  width: 90px;
+  height: 90px;
+}
+
+.new-course {
+  padding: var(--space-5);
+  border-left: 1px solid var(--grey-200);
+}
+
+.new-course h2 {
+  margin: 0;
+  font-size: var(--text-xl);
+}
+
+.new-course form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.new-course input[type="text"],
+.new-course input[type="number"],
+.new-course textarea {
+  padding: var(--space-2);
+  border: 1px solid var(--grey-200);
+  border-radius: 3px;
+  font: inherit;
+}
+
+.help {
+  margin: 0;
+  text-align: center;
+  font-size: var(--text-sm);
+  color: var(--grey-500);
+}
+
+fieldset {
+  margin: 0;
+  padding: var(--space-3);
+  border: 1px solid var(--grey-200);
+}
+
+fieldset label {
+  display: block;
+  padding: var(--space-1) 0;
+}
+
+.new-course button {
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--grey-500);
+  border-radius: 12px;
+  background: var(--grey-100);
+  font-size: var(--text-base);
+}
