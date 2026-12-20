@@ -1,0 +1,15 @@
+{
+  "name": "solucion-tools",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "verify": "node verify.mjs",
+    "verify:commits": "node verify.mjs --all-commits",
+    "check:comments": "node strip-comments.mjs --check ..",
+    "strip:comments": "node strip-comments.mjs .."
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.10.2",
+    "playwright": "1.57.0"
+  }
+}
