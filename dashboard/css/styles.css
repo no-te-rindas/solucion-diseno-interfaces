@@ -7,7 +7,7 @@ body {
   display: grid;
   grid-template-columns: 20% 1fr 30%;
   min-height: 100vh;
-  font-family: Arial, sans-serif;
+  font-family: "Montserrat", sans-serif;
   font-size: 15px;
   color: #333;
   background: #fff;
@@ -109,14 +109,14 @@ main {
   width: 100%;
   padding: 9px;
   border: 1px solid #ccc;
-  border-radius: 3px;
+  border-radius: 8px;
   font-size: 15px;
 }
 
 .search button {
   padding: 9px 15px;
   border: 1px solid #999;
-  border-radius: 12px;
+  border-radius: 8px;
   background: #eee;
   font-size: 15px;
 }
@@ -131,7 +131,7 @@ main {
 .stat {
   padding: 13px;
   border: 1px solid #ccc;
-  border-radius: 7px;
+  border-radius: 16px;
 }
 
 .stat p {
@@ -156,7 +156,7 @@ main {
   width: 100%;
   height: 260px;
   object-fit: cover;
-  border-radius: 7px;
+  border-radius: 16px;
 }
 
 .featured div {
@@ -192,7 +192,7 @@ main {
 .courses-header button {
   padding: 9px 15px;
   border: 1px solid #999;
-  border-radius: 12px;
+  border-radius: 8px;
   background: #eee;
   font-size: 15px;
 }
@@ -316,7 +316,7 @@ td a {
 .new-course textarea {
   padding: 9px;
   border: 1px solid #ccc;
-  border-radius: 3px;
+  border-radius: 8px;
   font: inherit;
 }
 
@@ -341,7 +341,7 @@ fieldset label {
 .new-course button {
   padding: 9px 15px;
   border: 1px solid #999;
-  border-radius: 12px;
+  border-radius: 8px;
   background: #eee;
   font-size: 15px;
 }
