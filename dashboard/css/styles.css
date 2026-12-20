@@ -344,10 +344,10 @@ td img {
   background: var(--grey-100);
 }
 
+td:nth-child(5),
 td:nth-child(6),
-td:nth-child(7),
-th:nth-child(6),
-th:nth-child(7) {
+th:nth-child(5),
+th:nth-child(6) {
   text-align: right;
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
@@ -363,7 +363,8 @@ td a:hover {
   text-decoration: underline;
 }
 
-td:nth-child(4) {
+.slug {
+  display: block;
   font-size: var(--text-sm);
   color: var(--grey-500);
 }
