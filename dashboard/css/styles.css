@@ -294,23 +294,24 @@ td:nth-child(4) {
   display: inline-block;
   padding: var(--space-1) var(--space-3);
   border-radius: 20px;
-  color: #ddd;
 }
 
 .published {
-  background: #2a9d8f;
+  background: var(--green-100);
+  color: var(--green-700);
 }
 
 .draft {
-  background: #8d8d99;
+  background: var(--grey-100);
+  color: var(--grey-700);
 }
 
 .price {
   display: inline-block;
   padding: var(--space-1) var(--space-3);
   border-radius: 20px;
-  background: #7b2cbf;
-  color: #bbb;
+  background: var(--purple-100);
+  color: var(--purple-700);
 }
 
 .menu {
