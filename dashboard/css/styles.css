@@ -217,16 +217,16 @@ main {
 
 .courses-header button {
   padding: var(--space-2) var(--space-4);
-  border: 1px solid #999;
+  border: 1px solid #ccc;
   border-radius: 8px;
-  background: #eee;
+  background: #fff;
   font-size: 15px;
 }
 
-.courses-header .danger {
-  border-color: #d62828;
-  background: #d62828;
-  color: #fff;
+button.tertiary {
+  border-color: transparent;
+  background: none;
+  color: #777;
 }
 
 table {
@@ -383,4 +383,11 @@ fieldset label {
   border-radius: 8px;
   background: #eee;
   font-size: 15px;
+}
+
+button.primary {
+  border-color: #db086f;
+  background: #db086f;
+  color: #fff;
+  font-weight: 600;
 }
