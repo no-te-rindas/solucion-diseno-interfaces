@@ -115,7 +115,7 @@ img {
 }
 
 main {
-  padding: var(--space-5) var(--space-6);
+  padding: var(--space-7);
 }
 
 .search {
@@ -144,11 +144,11 @@ main {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: var(--space-3);
-  margin-top: var(--space-5);
+  margin-top: var(--space-7);
 }
 
 .stat {
-  padding: var(--space-3);
+  padding: var(--space-6);
   border: 1px solid #ccc;
   border-radius: 16px;
 }
@@ -171,7 +171,7 @@ main {
 
 .featured {
   display: grid;
-  margin-top: var(--space-5);
+  margin-top: var(--space-7);
 }
 
 .featured > * {
@@ -201,7 +201,7 @@ main {
 }
 
 .courses {
-  margin-top: var(--space-5);
+  margin-top: var(--space-7);
 }
 
 .courses-header {
@@ -314,7 +314,7 @@ td:nth-child(4) {
 }
 
 .review {
-  margin-top: var(--space-5);
+  margin-top: var(--space-7);
 }
 
 .review h2 {
@@ -334,7 +334,7 @@ td:nth-child(4) {
 }
 
 .new-course {
-  padding: var(--space-5);
+  padding: var(--space-7) var(--space-6);
   border-left: 1px solid #ccc;
 }
 
@@ -346,8 +346,14 @@ td:nth-child(4) {
 .new-course form {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
+  gap: var(--space-2);
   margin-top: var(--space-4);
+}
+
+.new-course form > label:not(:first-child),
+.new-course fieldset,
+.new-course form > button {
+  margin-top: var(--space-6);
 }
 
 .new-course input[type="text"],
