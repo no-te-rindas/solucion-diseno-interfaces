@@ -45,7 +45,7 @@ body {
   display: grid;
   grid-template-columns: 20% 1fr 30%;
   min-height: 100vh;
-  font-family: Arial, sans-serif;
+  font-family: "Montserrat", sans-serif;
   font-size: var(--text-base);
   color: var(--grey-800);
   background: #fff;
@@ -147,14 +147,14 @@ main {
   width: 100%;
   padding: var(--space-2);
   border: 1px solid var(--grey-200);
-  border-radius: 3px;
+  border-radius: 8px;
   font-size: var(--text-base);
 }
 
 .search button {
   padding: var(--space-2) var(--space-4);
   border: 1px solid var(--grey-500);
-  border-radius: 12px;
+  border-radius: 8px;
   background: var(--grey-100);
   font-size: var(--text-base);
 }
@@ -169,7 +169,7 @@ main {
 .stat {
   padding: var(--space-3);
   border: 1px solid var(--grey-200);
-  border-radius: 7px;
+  border-radius: 16px;
 }
 
 .stat p {
@@ -194,7 +194,7 @@ main {
   width: 100%;
   height: 260px;
   object-fit: cover;
-  border-radius: 7px;
+  border-radius: 16px;
 }
 
 .featured div {
@@ -230,7 +230,7 @@ main {
 .courses-header button {
   padding: var(--space-2) var(--space-4);
   border: 1px solid var(--grey-500);
-  border-radius: 12px;
+  border-radius: 8px;
   background: var(--grey-100);
   font-size: var(--text-base);
 }
@@ -354,7 +354,7 @@ td a {
 .new-course textarea {
   padding: var(--space-2);
   border: 1px solid var(--grey-200);
-  border-radius: 3px;
+  border-radius: 8px;
   font: inherit;
 }
 
@@ -379,7 +379,7 @@ fieldset label {
 .new-course button {
   padding: var(--space-2) var(--space-4);
   border: 1px solid var(--grey-500);
-  border-radius: 12px;
+  border-radius: 8px;
   background: var(--grey-100);
   font-size: var(--text-base);
 }
