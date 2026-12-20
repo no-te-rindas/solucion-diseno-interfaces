@@ -47,7 +47,7 @@ body {
   min-height: 100vh;
   font-family: "Montserrat", sans-serif;
   font-size: var(--text-base);
-  color: #333;
+  color: var(--grey-800);
   background: #fff;
   line-height: 1.6;
 }
@@ -80,7 +80,7 @@ img {
   flex-direction: column;
   gap: var(--space-4);
   padding: var(--space-5) var(--space-3);
-  border-right: 1px solid #ccc;
+  border-right: 1px solid var(--grey-200);
 }
 
 .brand {
@@ -88,7 +88,7 @@ img {
   align-items: center;
   gap: var(--space-2);
   font-size: var(--text-base);
-  color: #333;
+  color: var(--grey-800);
   text-decoration: none;
 }
 
@@ -104,22 +104,22 @@ img {
   gap: var(--space-3);
   padding: var(--space-2);
   font-size: var(--text-base);
-  color: #777;
+  color: var(--grey-500);
   text-decoration: none;
-  border-bottom: 1px solid #ccc;
+  border-bottom: 1px solid var(--grey-200);
 }
 
 .nav [aria-current="page"] {
   font-weight: 600;
-  color: #111;
-  background: #f3f3f3;
+  color: var(--grey-900);
+  background: var(--grey-100);
   border-radius: 8px;
 }
 
 .nav svg {
   width: 20px;
   height: 20px;
-  color: #999;
+  color: var(--grey-500);
 }
 
 .user {
@@ -139,7 +139,7 @@ img {
   padding: 0;
   border: 0;
   background: none;
-  color: #333;
+  color: var(--grey-800);
 }
 
 main {
@@ -156,16 +156,16 @@ main {
 .search input {
   width: 100%;
   padding: var(--space-2);
-  border: 1px solid #ccc;
+  border: 1px solid var(--grey-200);
   border-radius: 8px;
   font-size: var(--text-base);
 }
 
 .search button {
   padding: var(--space-2) var(--space-4);
-  border: 1px solid #999;
+  border: 1px solid var(--grey-500);
   border-radius: 8px;
-  background: #eee;
+  background: var(--grey-100);
   font-size: var(--text-base);
 }
 
@@ -178,20 +178,20 @@ main {
 
 .stat {
   padding: var(--space-6);
-  border: 1px solid #ccc;
+  border: 1px solid var(--grey-200);
   border-radius: 16px;
 }
 
 .stat p {
   margin: 0;
   font-size: var(--text-base);
-  color: #777;
+  color: var(--grey-500);
 }
 
 .stat .stat-value {
   font-size: var(--text-2xl);
   font-weight: 700;
-  color: #111;
+  color: var(--grey-900);
   font-variant-numeric: tabular-nums;
 }
 
@@ -250,7 +250,7 @@ main {
 
 .courses-header button {
   padding: var(--space-2) var(--space-4);
-  border: 1px solid #ccc;
+  border: 1px solid var(--grey-200);
   border-radius: 8px;
   background: #fff;
   font-size: var(--text-base);
@@ -259,7 +259,7 @@ main {
 button.tertiary {
   border-color: transparent;
   background: none;
-  color: #777;
+  color: var(--grey-500);
 }
 
 table {
@@ -271,7 +271,7 @@ table {
 th,
 td {
   padding: var(--space-3) var(--space-2);
-  border: 1px solid #ccc;
+  border: 1px solid var(--grey-200);
   text-align: left;
   font-size: var(--text-base);
 }
@@ -284,7 +284,7 @@ h2 {
 th {
   font-size: var(--text-xs);
   font-weight: 600;
-  color: #777;
+  color: var(--grey-500);
   text-transform: uppercase;
   letter-spacing: 0.06em;
 }
@@ -314,7 +314,7 @@ td a:hover {
 
 td:nth-child(4) {
   font-size: var(--text-sm);
-  color: #777;
+  color: var(--grey-500);
 }
 
 .status {
@@ -329,8 +329,8 @@ td:nth-child(4) {
 }
 
 .draft {
-  background: #ececf1;
-  color: #4b4b5a;
+  background: var(--grey-100);
+  color: var(--grey-700);
 }
 
 .price {
@@ -358,13 +358,13 @@ td:nth-child(4) {
   padding: var(--space-2);
   list-style: none;
   background: #fff;
-  border: 1px solid #ccc;
+  border: 1px solid var(--grey-200);
 }
 
 .menu a {
   display: block;
   padding: var(--space-1) var(--space-2);
-  color: #333;
+  color: var(--grey-800);
 }
 
 .review {
@@ -377,9 +377,9 @@ td:nth-child(4) {
 
 .empty {
   padding: var(--space-5);
-  border: 1px dashed #ccc;
+  border: 1px dashed var(--grey-200);
   text-align: center;
-  color: #999;
+  color: var(--grey-500);
 }
 
 .empty svg {
@@ -389,7 +389,7 @@ td:nth-child(4) {
 
 .new-course {
   padding: var(--space-7) var(--space-6);
-  border-left: 1px solid #ccc;
+  border-left: 1px solid var(--grey-200);
 }
 
 .new-course h2 {
@@ -414,7 +414,7 @@ td:nth-child(4) {
 .new-course input[type="number"],
 .new-course textarea {
   padding: var(--space-2);
-  border: 1px solid #ccc;
+  border: 1px solid var(--grey-200);
   border-radius: 8px;
   font: inherit;
 }
@@ -423,13 +423,13 @@ td:nth-child(4) {
   margin: 0;
   text-align: left;
   font-size: var(--text-sm);
-  color: #999;
+  color: var(--grey-500);
 }
 
 fieldset {
   margin: 0;
   padding: var(--space-3);
-  border: 1px solid #ccc;
+  border: 1px solid var(--grey-200);
 }
 
 fieldset label {
@@ -439,9 +439,9 @@ fieldset label {
 
 .new-course button {
   padding: var(--space-2) var(--space-4);
-  border: 1px solid #999;
+  border: 1px solid var(--grey-500);
   border-radius: 8px;
-  background: #eee;
+  background: var(--grey-100);
   font-size: var(--text-base);
 }
 
