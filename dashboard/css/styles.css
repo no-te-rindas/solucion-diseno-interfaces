@@ -103,9 +103,16 @@ img {
   gap: var(--space-3);
   padding: var(--space-2);
   font-size: var(--text-base);
-  color: var(--grey-800);
+  color: var(--grey-500);
   text-decoration: none;
   border-bottom: 1px solid var(--grey-200);
+}
+
+.nav [aria-current="page"] {
+  font-weight: 600;
+  color: var(--grey-900);
+  background: var(--grey-100);
+  border-radius: 8px;
 }
 
 .nav svg {
@@ -176,6 +183,13 @@ main {
 .stat p {
   margin: 0;
   font-size: var(--text-base);
+  color: var(--grey-500);
+}
+
+.stat .stat-value {
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  color: var(--grey-900);
 }
 
 .stat .trend {
