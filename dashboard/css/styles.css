@@ -184,12 +184,16 @@ main {
   grid-template-columns: repeat(3, 1fr);
   gap: var(--space-3);
   margin-top: var(--space-7);
+  padding: var(--space-5);
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--primary-50), var(--grey-50));
 }
 
 .stat {
   padding: var(--space-6);
   border-radius: 16px;
   box-shadow: var(--shadow-sm);
+  background: hsl(0 0% 100%);
 }
 
 .stat p {
@@ -445,6 +449,8 @@ td:nth-child(4) {
 .new-course {
   padding: var(--space-7) var(--space-6);
   border-left: 1px solid var(--grey-200);
+  border-top: 4px solid var(--primary-500);
+  background: radial-gradient(var(--grey-200) 1px, transparent 1px) 0 0 / 16px 16px, var(--grey-50);
 }
 
 .new-course h2 {
