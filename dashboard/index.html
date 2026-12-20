@@ -31,7 +31,7 @@
 
   <main>
     <form class="search" role="search">
-      <label for="buscar">Buscar</label>
+      <label for="buscar" class="visually-hidden">Buscar</label>
       <input id="buscar" type="search" placeholder="Buscar curso...">
       <button type="submit">Buscar</button>
     </form>
@@ -152,9 +152,9 @@
       <p class="help">La descripción se muestra en la página del curso, en los buscadores y cuando alguien comparte el enlace en redes sociales, así que escribe en una o dos frases qué va a aprender el estudiante y para quién es el curso.</p>
       <fieldset>
         <legend>Nivel</legend>
-        <label><input type="radio" name="nivel" value="basico" checked> Básico</label>
-        <label><input type="radio" name="nivel" value="intermedio"> Intermedio</label>
-        <label><input type="radio" name="nivel" value="avanzado"> Avanzado</label>
+        <label class="choice"><input type="radio" name="nivel" value="basico" checked><span>Básico<small>Para quien empieza de cero</small></span></label>
+        <label class="choice"><input type="radio" name="nivel" value="intermedio"><span>Intermedio<small>Ya hizo un par de proyectos</small></span></label>
+        <label class="choice"><input type="radio" name="nivel" value="avanzado"><span>Avanzado<small>Busca su primer trabajo</small></span></label>
       </fieldset>
       <label for="precio">Precio en USD</label>
       <input id="precio" type="number" value="50">

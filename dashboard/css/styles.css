@@ -44,6 +44,10 @@
   box-sizing: border-box;
 }
 
+input {
+  accent-color: var(--primary-500);
+}
+
 body {
   margin: 0;
   display: grid;
@@ -161,11 +165,12 @@ main {
   display: flex;
   align-items: center;
   gap: var(--space-2);
+  position: relative;
 }
 
 .search input {
   width: 100%;
-  padding: var(--space-2);
+  padding: var(--space-3) 104px var(--space-3) var(--space-4);
   border: 1px solid var(--grey-200);
   border-radius: 8px;
   font-size: var(--text-base);
@@ -173,10 +178,13 @@ main {
 
 .search button {
   padding: var(--space-2) var(--space-4);
-  border: 1px solid var(--grey-500);
+  border: 0;
   border-radius: 8px;
-  background: var(--grey-100);
+  background: var(--grey-800);
   font-size: var(--text-base);
+  position: absolute;
+  right: var(--space-1);
+  color: hsl(0 0% 100%);
 }
 
 .stats {
@@ -536,9 +544,31 @@ fieldset {
   border: 0;
 }
 
-fieldset label {
+legend {
+  margin-bottom: var(--space-2);
+}
+
+.choice {
+  display: flex;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--grey-200);
+  border-radius: 8px;
+  background: hsl(0 0% 100%);
+  cursor: pointer;
+}
+
+.choice:has(:checked) {
+  border-color: var(--primary-500);
+  background: var(--primary-50);
+  box-shadow: 0 0 0 1px var(--primary-500);
+}
+
+.choice small {
   display: block;
-  padding: var(--space-1) 0;
+  font-size: var(--text-sm);
+  color: var(--grey-500);
 }
 
 .new-course button {
