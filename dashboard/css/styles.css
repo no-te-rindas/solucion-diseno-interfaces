@@ -235,18 +235,26 @@ main {
   height: 260px;
   object-fit: cover;
   border-radius: 16px;
+  filter: saturate(0.6) contrast(0.9);
 }
 
 .featured div {
-  align-self: end;
+  align-self: stretch;
   padding: var(--space-5);
   color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  border-radius: 16px;
+  background: linear-gradient(to top, hsl(224 32% 11% / 0.9), hsl(224 32% 11% / 0.2));
+  position: relative;
 }
 
 .featured h2 {
   margin: 0;
   font-size: var(--text-2xl);
   letter-spacing: -0.02em;
+  text-shadow: 0 0 24px hsl(224 32% 11% / 0.6);
 }
 
 .featured p {
@@ -424,8 +432,12 @@ td:nth-child(4) {
 }
 
 .empty svg {
-  width: 90px;
-  height: 90px;
+  width: 48px;
+  height: 48px;
+  padding: var(--space-3);
+  border-radius: 50%;
+  background: var(--primary-50);
+  color: var(--primary-500);
 }
 
 .new-course {
