@@ -7,6 +7,13 @@
   --space-6: 32px;
   --space-7: 48px;
   --space-8: 64px;
+
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-lg: 20px;
+  --text-xl: 24px;
+  --text-2xl: 32px;
 }
 
 * {
@@ -19,7 +26,7 @@ body {
   grid-template-columns: 240px minmax(0, 1fr) 360px;
   min-height: 100vh;
   font-family: "Montserrat", sans-serif;
-  font-size: 15px;
+  font-size: var(--text-base);
   color: #333;
   background: #fff;
 }
@@ -59,7 +66,7 @@ img {
   display: flex;
   align-items: center;
   gap: var(--space-2);
-  font-size: 15px;
+  font-size: var(--text-base);
   color: #333;
   text-decoration: none;
 }
@@ -75,7 +82,7 @@ img {
   align-items: center;
   gap: var(--space-3);
   padding: var(--space-2);
-  font-size: 15px;
+  font-size: var(--text-base);
   color: #777;
   text-decoration: none;
   border-bottom: 1px solid #ccc;
@@ -130,7 +137,7 @@ main {
   padding: var(--space-2);
   border: 1px solid #ccc;
   border-radius: 8px;
-  font-size: 15px;
+  font-size: var(--text-base);
 }
 
 .search button {
@@ -138,7 +145,7 @@ main {
   border: 1px solid #999;
   border-radius: 8px;
   background: #eee;
-  font-size: 15px;
+  font-size: var(--text-base);
 }
 
 .stats {
@@ -156,12 +163,12 @@ main {
 
 .stat p {
   margin: 0;
-  font-size: 15px;
+  font-size: var(--text-base);
   color: #777;
 }
 
 .stat .stat-value {
-  font-size: 28px;
+  font-size: var(--text-2xl);
   font-weight: 700;
   color: #111;
 }
@@ -194,7 +201,7 @@ main {
 
 .featured h2 {
   margin: 0;
-  font-size: 26px;
+  font-size: var(--text-2xl);
 }
 
 .featured p {
@@ -213,7 +220,7 @@ main {
 
 .courses-header h1 {
   margin: 0 auto 0 0;
-  font-size: 26px;
+  font-size: var(--text-2xl);
 }
 
 .courses-header button {
@@ -221,7 +228,7 @@ main {
   border: 1px solid #ccc;
   border-radius: 8px;
   background: #fff;
-  font-size: 15px;
+  font-size: var(--text-base);
 }
 
 button.tertiary {
@@ -241,11 +248,11 @@ td {
   padding: var(--space-3) var(--space-2);
   border: 1px solid #ccc;
   text-align: center;
-  font-size: 15px;
+  font-size: var(--text-base);
 }
 
 th {
-  font-size: 14px;
+  font-size: var(--text-sm);
   font-weight: 600;
   color: #777;
 }
@@ -260,7 +267,7 @@ td a {
 }
 
 td:nth-child(4) {
-  font-size: 14px;
+  font-size: var(--text-sm);
   color: #777;
 }
 
@@ -319,7 +326,7 @@ td:nth-child(4) {
 }
 
 .review h2 {
-  font-size: 22px;
+  font-size: var(--text-xl);
 }
 
 .empty {
@@ -341,7 +348,7 @@ td:nth-child(4) {
 
 .new-course h2 {
   margin: 0;
-  font-size: 22px;
+  font-size: var(--text-xl);
 }
 
 .new-course form {
@@ -369,7 +376,7 @@ td:nth-child(4) {
 .help {
   margin: 0;
   text-align: center;
-  font-size: 13px;
+  font-size: var(--text-sm);
   color: #999;
 }
 
@@ -389,7 +396,7 @@ fieldset label {
   border: 1px solid #999;
   border-radius: 8px;
   background: #eee;
-  font-size: 15px;
+  font-size: var(--text-base);
 }
 
 button.primary {
