@@ -8,12 +8,12 @@
   --space-7: 48px;
   --space-8: 64px;
 
-  --text-xs: 13px;
+  --text-xs: 12px;
   --text-sm: 14px;
-  --text-base: 15px;
-  --text-lg: 17px;
-  --text-xl: 22px;
-  --text-2xl: 26px;
+  --text-base: 16px;
+  --text-lg: 20px;
+  --text-xl: 24px;
+  --text-2xl: 32px;
 
   --grey-50: hsl(0 0% 97%);
   --grey-100: hsl(0 0% 93%);
