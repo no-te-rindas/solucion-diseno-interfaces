@@ -109,8 +109,9 @@ img {
 }
 
 .nav svg {
-  width: 30px;
-  height: 30px;
+  width: 20px;
+  height: 20px;
+  color: var(--grey-500);
 }
 
 .user {
@@ -255,12 +256,24 @@ td {
   font-size: var(--text-base);
 }
 
+th {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--grey-500);
+}
+
 td img {
   width: 30px;
 }
 
 td a {
   color: #0645ad;
+  font-weight: 600;
+}
+
+td:nth-child(4) {
+  font-size: var(--text-sm);
+  color: var(--grey-500);
 }
 
 .status {
