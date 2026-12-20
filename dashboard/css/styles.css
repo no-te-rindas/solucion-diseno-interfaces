@@ -14,6 +14,26 @@
   --text-lg: 20px;
   --text-xl: 24px;
   --text-2xl: 32px;
+
+  --grey-50: hsl(216 33% 97%);
+  --grey-100: hsl(216 26% 93%);
+  --grey-200: hsl(216 20% 85%);
+  --grey-300: hsl(216 16% 72%);
+  --grey-500: hsl(218 12% 46%);
+  --grey-700: hsl(220 18% 28%);
+  --grey-800: hsl(222 24% 18%);
+  --grey-900: hsl(224 32% 11%);
+
+  --primary-50: hsl(330 100% 96%);
+  --primary-100: hsl(330 95% 90%);
+  --primary-500: hsl(329 93% 45%);
+  --primary-700: hsl(322 90% 32%);
+
+  --green-100: hsl(158 64% 90%);
+  --green-700: hsl(163 82% 24%);
+  --purple-100: hsl(268 76% 94%);
+  --purple-700: hsl(274 72% 35%);
+  --red-700: hsl(354 75% 38%);
 }
 
 * {
@@ -176,7 +196,7 @@ main {
 }
 
 .trend {
-  color: #2a9d5c;
+  color: var(--green-700);
 }
 
 .featured {
@@ -304,8 +324,8 @@ td:nth-child(4) {
 }
 
 .published {
-  background: #d3f5e9;
-  color: #0b6b4f;
+  background: var(--green-100);
+  color: var(--green-700);
 }
 
 .draft {
@@ -317,8 +337,8 @@ td:nth-child(4) {
   display: inline-block;
   padding: var(--space-1) var(--space-3);
   border-radius: 20px;
-  background: #efe5fb;
-  color: #5a189a;
+  background: var(--purple-100);
+  color: var(--purple-700);
 }
 
 .menu {
@@ -426,8 +446,8 @@ fieldset label {
 }
 
 button.primary {
-  border-color: #db086f;
-  background: #db086f;
+  border-color: var(--primary-500);
+  background: var(--primary-500);
   color: #fff;
   font-weight: 600;
 }
