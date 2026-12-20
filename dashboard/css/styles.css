@@ -76,9 +76,16 @@ img {
   gap: var(--space-3);
   padding: var(--space-2);
   font-size: 15px;
-  color: #333;
+  color: #777;
   text-decoration: none;
   border-bottom: 1px solid #ccc;
+}
+
+.nav [aria-current="page"] {
+  font-weight: 600;
+  color: #111;
+  background: #f3f3f3;
+  border-radius: 8px;
 }
 
 .nav svg {
@@ -149,6 +156,13 @@ main {
 .stat p {
   margin: 0;
   font-size: 15px;
+  color: #777;
+}
+
+.stat .stat-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #111;
 }
 
 .trend {
