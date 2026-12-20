@@ -217,6 +217,7 @@ main {
 .featured {
   display: grid;
   margin-top: var(--space-7);
+  position: relative;
 }
 
 .featured > * {
@@ -245,6 +246,18 @@ main {
 .featured p {
   margin: var(--space-2) 0;
   max-width: 60ch;
+}
+
+.featured .featured-emblem {
+  position: absolute;
+  top: -32px;
+  right: var(--space-5);
+  width: 64px;
+  height: 64px;
+  padding: var(--space-2);
+  border-radius: 50%;
+  background: var(--grey-900);
+  box-shadow: 0 0 0 4px hsl(0 0% 100%), var(--shadow-md);
 }
 
 .courses {
@@ -468,4 +481,14 @@ button.primary {
   color: #fff;
   font-weight: 600;
   box-shadow: inset 0 1px 0 hsl(0 0% 100% / 0.25), var(--shadow-sm);
+  transition: box-shadow 0.15s, translate 0.15s;
+}
+
+button.primary:hover {
+  box-shadow: inset 0 1px 0 hsl(0 0% 100% / 0.25), var(--shadow-md);
+}
+
+button.primary:active {
+  translate: 0 1px;
+  box-shadow: inset 0 1px 2px hsl(224 32% 11% / 0.3);
 }
