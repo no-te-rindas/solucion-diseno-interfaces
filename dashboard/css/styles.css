@@ -49,6 +49,7 @@ body {
   font-size: var(--text-base);
   color: var(--grey-800);
   background: #fff;
+  line-height: 1.6;
 }
 
 svg {
@@ -226,6 +227,7 @@ main {
 
 .featured p {
   margin: var(--space-2) 0;
+  max-width: 60ch;
 }
 
 .courses {
@@ -269,6 +271,11 @@ td {
   border: 1px solid var(--grey-200);
   text-align: center;
   font-size: var(--text-base);
+}
+
+h1,
+h2 {
+  line-height: 1.2;
 }
 
 th {
@@ -395,7 +402,7 @@ td:nth-child(4) {
 
 .help {
   margin: 0;
-  text-align: center;
+  text-align: left;
   font-size: var(--text-sm);
   color: var(--grey-500);
 }
